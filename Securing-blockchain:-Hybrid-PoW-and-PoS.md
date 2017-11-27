@@ -2,7 +2,7 @@
 
 + Shall be decentralized  
 + Shall have fixed block creation time  
-+ Shall not allow blocks empty or fewer transactions  
++ Shall not allow empty blocks or blocks with fewer transactions  
 
 # PoS
 
